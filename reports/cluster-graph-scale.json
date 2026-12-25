@@ -1,0 +1,57 @@
+{
+  "purpose": "鲁棒性与耗时（不参与准确率声明）",
+  "events": 400,
+  "seed": 20260901,
+  "build_ms": 0.47,
+  "stats": {
+    "nodes": 7,
+    "edges": 8,
+    "self_loops": 0,
+    "isolated_nodes": 0,
+    "events": 400
+  },
+  "edges_at_jaccard_0.3": 0,
+  "top5_edges_by_jaccard": [
+    {
+      "factors": [
+        "R3",
+        "R4"
+      ],
+      "cooccurrence": 36,
+      "jaccard": 0.213
+    },
+    {
+      "factors": [
+        "R1",
+        "R6"
+      ],
+      "cooccurrence": 25,
+      "jaccard": 0.1724
+    },
+    {
+      "factors": [
+        "R7",
+        "R9"
+      ],
+      "cooccurrence": 15,
+      "jaccard": 0.1442
+    },
+    {
+      "factors": [
+        "R2",
+        "R3"
+      ],
+      "cooccurrence": 17,
+      "jaccard": 0.1206
+    },
+    {
+      "factors": [
+        "R6",
+        "R7"
+      ],
+      "cooccurrence": 17,
+      "jaccard": 0.1181
+    }
+  ],
+  "isolated_nodes": []
+}

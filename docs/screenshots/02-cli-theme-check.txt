@@ -1,0 +1,12 @@
+令牌源：design-system/tokens.json（v1.0.0）
+配色方案：light
+  控件覆盖：33 类（阈值 ≥10）
+  hover：15 类控件（QPushButton、QToolButton、QLineEdit、QTextEdit、QPlainTextEdit、QComboBox…）
+  pressed：3 类控件（QPushButton、QToolButton、QSpinBox）
+  focus：13 类控件（QPushButton、QToolButton、QLineEdit、QTextEdit、QPlainTextEdit、QComboBox…）
+  disabled：13 类控件（QPushButton、QToolButton、QLineEdit、QTextEdit、QPlainTextEdit、QComboBox…）
+  主题文件裸尺寸：无
+  产品代码裸色值：无
+  图标清单：Lucide SVG 28 枚（emoji 0）
+  动效档位：120 / 180 / 240 / 320 ms（减少动效时全部归零）
+  体检结论：通过

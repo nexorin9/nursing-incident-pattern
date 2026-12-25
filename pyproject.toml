@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nursing-incident-pattern"
+version = "0.1.0"
+description = "护理不良事件模式分析系统：把各科室上报的护理不良事件按批次归并成带制度条款依据的模式族"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+xlsx = ["openpyxl>=3.1"]
+ui = ["PySide6>=6.5"]
+dev = ["pytest>=8.0", "pytest-qt>=4.4"]
+
+[project.scripts]
+nursing-incident-pattern = "nursing_incident_pattern.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+nursing_incident_pattern = [
+    "prompts/*.txt",
+    "ui/*.qss",
+    "ui/assets/icons/*.svg",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

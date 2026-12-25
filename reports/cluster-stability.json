@@ -1,0 +1,45 @@
+{
+  "drift_threshold": 0.7,
+  "overall_stable": true,
+  "baseline_cluster_count": 3,
+  "node_count": 9,
+  "event_count": 400,
+  "perturbations": [
+    {
+      "name": "order_shuffle",
+      "enabled": true,
+      "consistency": 1.0,
+      "comparable_pairs": 36,
+      "cluster_count_baseline": 3,
+      "cluster_count_perturbed": 3,
+      "cluster_count_delta": 0,
+      "stable": true,
+      "detail": "同簇对一致性 1.0000（可比 36 对）≥ 阈值 0.7，稳定"
+    },
+    {
+      "name": "sampling_drop",
+      "enabled": true,
+      "consistency": 1.0,
+      "comparable_pairs": 36,
+      "cluster_count_baseline": 3,
+      "cluster_count_perturbed": 3,
+      "cluster_count_delta": 0,
+      "stable": true,
+      "detail": "同簇对一致性 1.0000（可比 36 对）≥ 阈值 0.7，稳定"
+    },
+    {
+      "name": "synonym_substitution",
+      "enabled": true,
+      "consistency": 1.0,
+      "comparable_pairs": 36,
+      "cluster_count_baseline": 3,
+      "cluster_count_perturbed": 3,
+      "cluster_count_delta": 0,
+      "stable": true,
+      "detail": "同簇对一致性 1.0000（可比 36 对）≥ 阈值 0.7，稳定"
+    }
+  ],
+  "discipline": "簇稳定性只测鲁棒性与切分可信度，不参与准确率声明；不稳定切分阻断自动命名",
+  "graph": "三簇强共现 + 弱桥（合成真实形态，400 事件）",
+  "seed": 20260901
+}

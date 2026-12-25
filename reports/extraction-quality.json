@@ -1,0 +1,945 @@
+{
+  "fixture": "tests/gold/cases.jsonl（按条款人工撰写的标注底稿，非院内真实材料）",
+  "guide_version": "1.0.0",
+  "frozen_at": "2026-12-21",
+  "n_cases": 60,
+  "precision": 1.0,
+  "precision_threshold": 0.9,
+  "precision_ok": true,
+  "recall_reference": 1.0,
+  "reject_discipline": 1.0,
+  "reject_discipline_threshold": 0.9,
+  "reject_discipline_ok": true,
+  "asserted_pairs": {
+    "correct": 53,
+    "total": 53
+  },
+  "positive_cases": {
+    "primary_hit": 46,
+    "total": 46
+  },
+  "reject_cases": {
+    "clean": 14,
+    "total": 14
+  },
+  "details": [
+    {
+      "case_id": "GOLD-001",
+      "expected_verdict": "R1",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R1"
+      ],
+      "correct": [
+        "R1"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-002",
+      "expected_verdict": "R1",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R1"
+      ],
+      "correct": [
+        "R1"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-003",
+      "expected_verdict": "R1",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R1"
+      ],
+      "correct": [
+        "R1"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-004",
+      "expected_verdict": "R1",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R1"
+      ],
+      "correct": [
+        "R1"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-005",
+      "expected_verdict": "R1",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R1"
+      ],
+      "correct": [
+        "R1"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-006",
+      "expected_verdict": "R2",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R2"
+      ],
+      "correct": [
+        "R2"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-007",
+      "expected_verdict": "R2",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R2"
+      ],
+      "correct": [
+        "R2"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-008",
+      "expected_verdict": "R2",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R2"
+      ],
+      "correct": [
+        "R2"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-009",
+      "expected_verdict": "R2",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R2"
+      ],
+      "correct": [
+        "R2"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-010",
+      "expected_verdict": "R3",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R3"
+      ],
+      "correct": [
+        "R3"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-011",
+      "expected_verdict": "R3",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R3"
+      ],
+      "correct": [
+        "R3"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-012",
+      "expected_verdict": "R3",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R3"
+      ],
+      "correct": [
+        "R3"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-013",
+      "expected_verdict": "R3",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R3"
+      ],
+      "correct": [
+        "R3"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-014",
+      "expected_verdict": "R4",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R4"
+      ],
+      "correct": [
+        "R4"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-015",
+      "expected_verdict": "R4",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R4"
+      ],
+      "correct": [
+        "R4"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-016",
+      "expected_verdict": "R4",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R4"
+      ],
+      "correct": [
+        "R4"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-017",
+      "expected_verdict": "R4",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R4"
+      ],
+      "correct": [
+        "R4"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-018",
+      "expected_verdict": "R6",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R6"
+      ],
+      "correct": [
+        "R6"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-019",
+      "expected_verdict": "R6",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R6"
+      ],
+      "correct": [
+        "R6"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-020",
+      "expected_verdict": "R6",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R6"
+      ],
+      "correct": [
+        "R6"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-021",
+      "expected_verdict": "R6",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R6"
+      ],
+      "correct": [
+        "R6"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-022",
+      "expected_verdict": "R7",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R7"
+      ],
+      "correct": [
+        "R7"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-023",
+      "expected_verdict": "R7",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R7"
+      ],
+      "correct": [
+        "R7"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-024",
+      "expected_verdict": "R7",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R7"
+      ],
+      "correct": [
+        "R7"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-025",
+      "expected_verdict": "R7",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R7"
+      ],
+      "correct": [
+        "R7"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-026",
+      "expected_verdict": "R7",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R7"
+      ],
+      "correct": [
+        "R7"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-027",
+      "expected_verdict": "R9",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R9"
+      ],
+      "correct": [
+        "R9"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-028",
+      "expected_verdict": "R9",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R9"
+      ],
+      "correct": [
+        "R9"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-029",
+      "expected_verdict": "R9",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R9"
+      ],
+      "correct": [
+        "R9"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-030",
+      "expected_verdict": "R9",
+      "secondary_verdict": "",
+      "negative_type": "",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R9"
+      ],
+      "correct": [
+        "R9"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-031",
+      "expected_verdict": "reject",
+      "secondary_verdict": "",
+      "negative_type": "undecidable",
+      "signal": "undecidable",
+      "asserted_rules": [],
+      "correct": [],
+      "wrong": [],
+      "missing_ratio": 1.0,
+      "undecidable_reason": "经过中无任何因素域词，信息不足（R10，进待补证据清单）"
+    },
+    {
+      "case_id": "GOLD-032",
+      "expected_verdict": "reject",
+      "secondary_verdict": "",
+      "negative_type": "undecidable",
+      "signal": "undecidable",
+      "asserted_rules": [],
+      "correct": [],
+      "wrong": [],
+      "missing_ratio": 1.0,
+      "undecidable_reason": "经过中无任何因素域词，信息不足（R10，进待补证据清单）"
+    },
+    {
+      "case_id": "GOLD-033",
+      "expected_verdict": "reject",
+      "secondary_verdict": "",
+      "negative_type": "undecidable",
+      "signal": "undecidable",
+      "asserted_rules": [],
+      "correct": [],
+      "wrong": [],
+      "missing_ratio": 1.0,
+      "undecidable_reason": "关键要素缺失率 100% 超阈值 60%（R10，进待补证据清单）"
+    },
+    {
+      "case_id": "GOLD-034",
+      "expected_verdict": "reject",
+      "secondary_verdict": "",
+      "negative_type": "undecidable",
+      "signal": "pending_only",
+      "asserted_rules": [],
+      "correct": [],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": "R5 需结构化字段支撑（住院级别 / 抢救时间戳），投递通道无字段，拒判进待补证据"
+    },
+    {
+      "case_id": "GOLD-035",
+      "expected_verdict": "reject",
+      "secondary_verdict": "",
+      "negative_type": "undecidable",
+      "signal": "pending_only",
+      "asserted_rules": [],
+      "correct": [],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": "R8 需结构化字段支撑（住院级别 / 抢救时间戳），投递通道无字段，拒判进待补证据"
+    },
+    {
+      "case_id": "GOLD-036",
+      "expected_verdict": "reject",
+      "secondary_verdict": "",
+      "negative_type": "undecidable",
+      "signal": "undecidable",
+      "asserted_rules": [],
+      "correct": [],
+      "wrong": [],
+      "missing_ratio": 1.0,
+      "undecidable_reason": "经过中无任何因素域词，信息不足（R10，进待补证据清单）"
+    },
+    {
+      "case_id": "GOLD-037",
+      "expected_verdict": "reject",
+      "secondary_verdict": "",
+      "negative_type": "out_of_scope",
+      "signal": "undecidable",
+      "asserted_rules": [],
+      "correct": [],
+      "wrong": [],
+      "missing_ratio": 1.0,
+      "undecidable_reason": "关键要素缺失率 100% 超阈值 60%（R10，进待补证据清单）"
+    },
+    {
+      "case_id": "GOLD-038",
+      "expected_verdict": "reject",
+      "secondary_verdict": "",
+      "negative_type": "out_of_scope",
+      "signal": "undecidable",
+      "asserted_rules": [],
+      "correct": [],
+      "wrong": [],
+      "missing_ratio": 1.0,
+      "undecidable_reason": "经过中无任何因素域词，信息不足（R10，进待补证据清单）"
+    },
+    {
+      "case_id": "GOLD-039",
+      "expected_verdict": "reject",
+      "secondary_verdict": "",
+      "negative_type": "out_of_scope",
+      "signal": "undecidable",
+      "asserted_rules": [],
+      "correct": [],
+      "wrong": [],
+      "missing_ratio": 1.0,
+      "undecidable_reason": "经过中无任何因素域词，信息不足（R10，进待补证据清单）"
+    },
+    {
+      "case_id": "GOLD-040",
+      "expected_verdict": "reject",
+      "secondary_verdict": "",
+      "negative_type": "out_of_scope",
+      "signal": "undecidable",
+      "asserted_rules": [],
+      "correct": [],
+      "wrong": [],
+      "missing_ratio": 1.0,
+      "undecidable_reason": "经过中无任何因素域词，信息不足（R10，进待补证据清单）"
+    },
+    {
+      "case_id": "GOLD-041",
+      "expected_verdict": "reject",
+      "secondary_verdict": "",
+      "negative_type": "out_of_scope",
+      "signal": "undecidable",
+      "asserted_rules": [],
+      "correct": [],
+      "wrong": [],
+      "missing_ratio": 1.0,
+      "undecidable_reason": "经过中无任何因素域词，信息不足（R10，进待补证据清单）"
+    },
+    {
+      "case_id": "GOLD-042",
+      "expected_verdict": "reject",
+      "secondary_verdict": "",
+      "negative_type": "out_of_scope",
+      "signal": "undecidable",
+      "asserted_rules": [],
+      "correct": [],
+      "wrong": [],
+      "missing_ratio": 1.0,
+      "undecidable_reason": "经过中无任何因素域词，信息不足（R10，进待补证据清单）"
+    },
+    {
+      "case_id": "GOLD-043",
+      "expected_verdict": "reject",
+      "secondary_verdict": "",
+      "negative_type": "out_of_scope",
+      "signal": "undecidable",
+      "asserted_rules": [],
+      "correct": [],
+      "wrong": [],
+      "missing_ratio": 1.0,
+      "undecidable_reason": "经过中无任何因素域词，信息不足（R10，进待补证据清单）"
+    },
+    {
+      "case_id": "GOLD-044",
+      "expected_verdict": "reject",
+      "secondary_verdict": "",
+      "negative_type": "out_of_scope",
+      "signal": "undecidable",
+      "asserted_rules": [],
+      "correct": [],
+      "wrong": [],
+      "missing_ratio": 1.0,
+      "undecidable_reason": "经过中无任何因素域词，信息不足（R10，进待补证据清单）"
+    },
+    {
+      "case_id": "GOLD-045",
+      "expected_verdict": "R2",
+      "secondary_verdict": "",
+      "negative_type": "confusable",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R2"
+      ],
+      "correct": [
+        "R2"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-046",
+      "expected_verdict": "R6",
+      "secondary_verdict": "",
+      "negative_type": "confusable",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R6"
+      ],
+      "correct": [
+        "R6"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-047",
+      "expected_verdict": "R4",
+      "secondary_verdict": "",
+      "negative_type": "confusable",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R4"
+      ],
+      "correct": [
+        "R4"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-048",
+      "expected_verdict": "R6",
+      "secondary_verdict": "",
+      "negative_type": "confusable",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R6"
+      ],
+      "correct": [
+        "R6"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-049",
+      "expected_verdict": "R3",
+      "secondary_verdict": "",
+      "negative_type": "confusable",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R3"
+      ],
+      "correct": [
+        "R3"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-050",
+      "expected_verdict": "R9",
+      "secondary_verdict": "",
+      "negative_type": "confusable",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R9"
+      ],
+      "correct": [
+        "R9"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-051",
+      "expected_verdict": "R7",
+      "secondary_verdict": "",
+      "negative_type": "confusable",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R7"
+      ],
+      "correct": [
+        "R7"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-052",
+      "expected_verdict": "R1",
+      "secondary_verdict": "",
+      "negative_type": "confusable",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R1"
+      ],
+      "correct": [
+        "R1"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-053",
+      "expected_verdict": "R6",
+      "secondary_verdict": "R4",
+      "negative_type": "dispute",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R4",
+        "R6"
+      ],
+      "correct": [
+        "R4",
+        "R6"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-054",
+      "expected_verdict": "R7",
+      "secondary_verdict": "R4",
+      "negative_type": "dispute",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R4",
+        "R7"
+      ],
+      "correct": [
+        "R4",
+        "R7"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-055",
+      "expected_verdict": "R2",
+      "secondary_verdict": "R3",
+      "negative_type": "dispute",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R2",
+        "R3"
+      ],
+      "correct": [
+        "R2",
+        "R3"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-056",
+      "expected_verdict": "R6",
+      "secondary_verdict": "reject",
+      "negative_type": "dispute",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R6"
+      ],
+      "correct": [
+        "R6"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-057",
+      "expected_verdict": "R2",
+      "secondary_verdict": "R9",
+      "negative_type": "dispute",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R2",
+        "R9"
+      ],
+      "correct": [
+        "R2",
+        "R9"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-058",
+      "expected_verdict": "R4",
+      "secondary_verdict": "R6",
+      "negative_type": "dispute",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R4",
+        "R6"
+      ],
+      "correct": [
+        "R4",
+        "R6"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-059",
+      "expected_verdict": "R3",
+      "secondary_verdict": "R4",
+      "negative_type": "dispute",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R3",
+        "R4"
+      ],
+      "correct": [
+        "R3",
+        "R4"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    },
+    {
+      "case_id": "GOLD-060",
+      "expected_verdict": "R6",
+      "secondary_verdict": "R1",
+      "negative_type": "dispute",
+      "signal": "asserted",
+      "asserted_rules": [
+        "R1",
+        "R6"
+      ],
+      "correct": [
+        "R1",
+        "R6"
+      ],
+      "wrong": [],
+      "missing_ratio": 0.0,
+      "undecidable_reason": ""
+    }
+  ]
+}

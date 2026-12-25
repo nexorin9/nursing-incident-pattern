@@ -1,0 +1,38 @@
+{
+  "count": 500,
+  "source": "local",
+  "seed": 20260901,
+  "generated_at": "2026-12-21T23:04:22",
+  "form_distribution": {
+    "每族出现次数": {
+      "R5": 26,
+      "R7": 28,
+      "R2": 33,
+      "R1": 39,
+      "R9": 39,
+      "R3": 28,
+      "R10": 39,
+      "R8": 22,
+      "R4": 35,
+      "R6": 33
+    },
+    "超长单元格": 34,
+    "空事件经过": 20,
+    "空白科室": 10,
+    "重复事件编号": 9,
+    "同义写法": 288
+  },
+  "files": {
+    "events.csv": {
+      "sha256": "ccdf659adf489b7c4e6dfec46849a42f48a7bea7dae3a4ea6d6161a2a85eb775",
+      "encoding": "utf-8"
+    },
+    "events_gbk.csv": {
+      "sha256": "487ef288d46378adb4b6e511bda3e9389ee003889f29f84f135d253862b50f65",
+      "encoding": "gb18030",
+      "rows": 60
+    }
+  },
+  "degraded_reason": "auto 默认本地模板库（不依赖网络）",
+  "discipline": "压力集只测鲁棒性与容量，不参与任何准确率声明；与 tests/gold/ 物理分开"
+}

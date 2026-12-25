@@ -1,0 +1,65 @@
+{
+  "criterion": "jaccard",
+  "plateau_ratio": 0.9,
+  "node_count": 9,
+  "event_count": 17,
+  "matrix": {
+    "thresholds": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.7
+    ],
+    "cluster_count": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "avg_intra_similarity": [
+      0.855026,
+      0.855026,
+      0.855026,
+      0.855026,
+      0.855026,
+      0.855026
+    ],
+    "avg_inter_similarity": [
+      0.091667,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unassigned_event_count": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "recommended_interval": [
+    0.0,
+    0.7
+  ],
+  "inflection": 0.0,
+  "plateau_thresholds": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    0.7
+  ],
+  "reason": "平台区：同簇相似度 ≥ 90% × 峰值 0.8550 的阈值档 (0.0, 0.1, 0.2, 0.3, 0.5, 0.7)；推荐区间 (0.0, 0.7)（拐点 0.0）",
+  "discipline": "阈值敏感性只测切分依据与鲁棒性，不参与准确率声明",
+  "graph": "三簇强共现 + 弱桥（合成真实形态）",
+  "seed": "deterministic（无随机源）"
+}

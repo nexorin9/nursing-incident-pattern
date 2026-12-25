@@ -1,0 +1,25 @@
+{
+  "batch_ref": "2026Q1-synthetic-320",
+  "seed": 20260901,
+  "criterion": "jaccard",
+  "core": {
+    "cluster_count": 3,
+    "avg_intra_similarity": 0.40057,
+    "avg_inter_similarity": 0.191249,
+    "hierarchy_monotonic": 1.0,
+    "unassigned_event_count": 0
+  },
+  "baseline": {
+    "cluster_count": 4,
+    "avg_intra_similarity": 0.452065,
+    "avg_inter_similarity": 0.202885,
+    "hierarchy_monotonic": 0.5,
+    "unassigned_event_count": 0
+  },
+  "core_wins": false,
+  "warnings": [
+    "核心同簇相似度 0.40057 未优于退化档 0.452065——如实记录，不压低对照"
+  ],
+  "interpretation": "退化档在某些指标上不弱于核心——如实记录（见 warnings），不压低对照",
+  "discipline": "行为对照只守同簇高相似/跨簇低相似/层级单调契约，不做算法复刻，不参与准确率声明"
+}

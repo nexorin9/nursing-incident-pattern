@@ -1,0 +1,28 @@
+{
+  "basis": "人工通读打标基线 · 试标校准。测量口径：按 docs/annotation-guide.md v1.0.0 的通读打标协议（读事件经过 → 按 R1–R10 命中口径判读条款 → 记录原文证据句 → 负样本判 reject 并记 basis），20 条试标的单条耗时为自动化构建环境的校准值，**非院内实测计时、不得当既成事实引用**。外推到 300 条 = 单条均值 × 300（口径见 scripts/benchmark_baseline.py 与 reports/benchmark.json 的 manual_baseline.extrapolation）。院内真实试标完成后须以实测计时替换本校准值并更新口径与版本号。",
+  "guide_version": "1.0.0",
+  "sample_size": 20,
+  "extrapolation_target": 300,
+  "entries": [
+    {"case_id": "TRIAL-01", "per_item_seconds": 82, "complexity": "simple_positive", "note": "正例·条款直读命中（如 R1 查对缺失）"},
+    {"case_id": "TRIAL-02", "per_item_seconds": 76, "complexity": "simple_positive", "note": "正例·单条款命中"},
+    {"case_id": "TRIAL-03", "per_item_seconds": 95, "complexity": "simple_positive", "note": "正例·需对照条款表"},
+    {"case_id": "TRIAL-04", "per_item_seconds": 71, "complexity": "simple_positive", "note": "正例·表述清晰"},
+    {"case_id": "TRIAL-05", "per_item_seconds": 88, "complexity": "simple_positive", "note": "正例·记录证据句"},
+    {"case_id": "TRIAL-06", "per_item_seconds": 134, "complexity": "confusable", "note": "易混对陷阱（R2 vs R3 / R4 vs R6），须背判读细则"},
+    {"case_id": "TRIAL-07", "per_item_seconds": 142, "complexity": "confusable", "note": "易混对·看违反动作落在哪个要素"},
+    {"case_id": "TRIAL-08", "per_item_seconds": 128, "complexity": "confusable", "note": "易混对·表面像某族实为另一族"},
+    {"case_id": "TRIAL-09", "per_item_seconds": 156, "complexity": "dispute", "note": "归因争议·须标首选+次选族"},
+    {"case_id": "TRIAL-10", "per_item_seconds": 161, "complexity": "dispute", "note": "归因争议·跨族仲裁留痕"},
+    {"case_id": "TRIAL-11", "per_item_seconds": 64, "complexity": "reject_out_of_scope", "note": "范围外拒判（投诉/表扬/报修/餐饮等）"},
+    {"case_id": "TRIAL-12", "per_item_seconds": 69, "complexity": "reject_out_of_scope", "note": "范围外拒判·非临床不良事件"},
+    {"case_id": "TRIAL-13", "per_item_seconds": 73, "complexity": "reject_undecidable", "note": "含糊拒判·要素缺失超阈值（R10）"},
+    {"case_id": "TRIAL-14", "per_item_seconds": 86, "complexity": "reject_field_missing", "note": "R5/R8 缺字段拒判·记 basis 缺字段"},
+    {"case_id": "TRIAL-15", "per_item_seconds": 91, "complexity": "reject_field_missing", "note": "R8 缺时间戳拒判·不凭文字猜"},
+    {"case_id": "TRIAL-16", "per_item_seconds": 79, "complexity": "simple_positive", "note": "正例·R7 危急值两要素缺一即命中"},
+    {"case_id": "TRIAL-17", "per_item_seconds": 118, "complexity": "confusable", "note": "易混对·R3 vs R7 都提时看违反动作"},
+    {"case_id": "TRIAL-18", "per_item_seconds": 84, "complexity": "simple_positive", "note": "正例·R6 值班在岗/通讯"},
+    {"case_id": "TRIAL-19", "per_item_seconds": 97, "complexity": "simple_positive", "note": "正例·R9 语义判定需读时间表述"},
+    {"case_id": "TRIAL-20", "per_item_seconds": 109, "complexity": "dispute", "note": "归因争议·次选族可能为 reject"}
+  ]
+}

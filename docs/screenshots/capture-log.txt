@@ -1,0 +1,10 @@
+采集命令：python scripts/capture_screenshots.py
+开始时间：2026-12-22T00:30:06
+结束时间：2026-12-22T00:30:07
+截图（6 张，offscreen 真实渲染 grab）：
+  01-main-full.png
+  02-empty.png
+  03-error.png
+  04-loading.png
+  05-review.png
+  06-writeback-receipt.png

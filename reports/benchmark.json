@@ -1,0 +1,44 @@
+{
+  "product_batch": {
+    "batch_source": "tests/stress/events.csv（投递批次，仅作性能测量输入；已跳过超长鲁棒性样本）",
+    "batch_size": 300,
+    "wall_clock_seconds": 0.0697,
+    "includes": [
+      "投递读取",
+      "因素抽取",
+      "三态判定",
+      "归并聚类",
+      "三层嵌入",
+      "簇→模式族对齐"
+    ],
+    "model_connected": false,
+    "timing_note": "本轮模型未接入（ai_role=core 降级），测的是确定性判定路径耗时；ModelGateway 接入后 R2/R9 语义复核会增加模型调用延迟",
+    "stats": {
+      "batch_size": 300,
+      "hit_events": 177,
+      "clusters": 1,
+      "embedding_records": 674,
+      "matched_clusters": 1,
+      "unmatched_clusters": 0,
+      "model_connected": false
+    }
+  },
+  "manual_baseline": {
+    "sample_size": 20,
+    "mean_per_item_seconds": 100.15,
+    "target_count": 300,
+    "extrapolated_seconds": 30045.0,
+    "extrapolated_hours": 8.35,
+    "extrapolation_formula": "mean_per_item_seconds × target_count",
+    "measurement_basis": "人工通读打标基线 · 试标校准。测量口径：按 docs/annotation-guide.md v1.0.0 的通读打标协议（读事件经过 → 按 R1–R10 命中口径判读条款 → 记录原文证据句 → 负样本判 reject 并记 basis），20 条试标的单条耗时为自动化构建环境的校准值，**非院内实测计时、不得当既成事实引用**。外推到 300 条 = 单条均值 × 300（口径见 scripts/benchmark_baseline.py 与 reports/benchmark.json 的 manual_baseline.extrapolation）。院内真实试标完成后须以实测计时替换本校准值并更新口径与版本号。",
+    "guide_version": "1.0.0",
+    "is_established_fact": false,
+    "note": "试标校准值（非院内实测计时），不得当既成事实引用；院内试标完成后以实测替换"
+  },
+  "merge_hit_rate": 0.966667,
+  "clause_hit_rate": 1.0,
+  "speedup_factor": 430972.7,
+  "speedup_note": "加速倍数由试标校准人工基线 ÷ 实测产品耗时派生，非既成事实",
+  "headline": "季度 300 份事件：人工通读打标约 8.35 小时（试标校准口径，非既成事实），产品跑批约 0.07 秒（确定性路径，含嵌入与归并，实跑；模型接入后另计语义复核延迟）；归并命中率 96.7%、条款命中率 100.0%（以 60 例人工标注为参照）",
+  "discipline": "命中率/准确率只用 tests/gold/ 人工标注真值；tests/stress/ 仅作产品跑批耗时输入（性能测量，不参与准确率声明）；人工基线为试标校准值、带外推口径、不得当既成事实引用"
+}
